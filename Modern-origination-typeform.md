@@ -1,5 +1,5 @@
 * issue: digest cycle conflict rending issue
-* fix: use css (vw, vh) and vanilla js
+* fix: use css (vw, vh) and vanilla js http://www.zhangxinxu.com/wordpress/2012/09/new-viewport-relative-units-vw-vh-vm-vmin/
 * issue: lack of auto background color
 * fix: css3 even & odd pseudo selector
 * issue: no auto focus management

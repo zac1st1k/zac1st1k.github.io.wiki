@@ -8,5 +8,5 @@
 * fix: add scroll to elm feature
 * issue: landing page is not sharing the style
 * fix: treat landing/welcome page as a normal blade
-* js & font driven spinner
-* pure CSS3 (transform: rotate) local (flex) and full page (fixed) spinner
+* issue: js & font driven spinner
+* fix: pure CSS3 (transform: rotate) local (flex) and full page (fixed) spinner

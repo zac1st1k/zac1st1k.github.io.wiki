@@ -6,3 +6,5 @@
 * fix: autofocus and button trigger
 * issue: scroll back to invalid control doesn't have animation
 * fix: add scroll to elm feature
+* issue: landing page is not sharing the style
+* fix: treat landing/welcome page as a normal blade

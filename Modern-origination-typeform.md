@@ -10,3 +10,5 @@
 * fix: treat landing/welcome page as a normal blade
 * issue: js & font driven spinner
 * fix: pure CSS3 (transform: rotate) local (flex) and full page (fixed) spinner
+* issue: bouncing scroll bar
+* fix: margin-left: calc(100vw - 100%);

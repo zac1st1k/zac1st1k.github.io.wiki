@@ -28,3 +28,6 @@ use
   * When element.remove() is executed that element and all of its children will be removed from the DOM together will all event handlers attached via for example element.on.
 
   * It will not destroy the $scope associated with the element.
+
+***
+ * Best Practice: Always provide a cloneFn (clone attach function) when you call a transclude function since you then get a fresh clone of the original DOM and also have access to the new transclusion scope.

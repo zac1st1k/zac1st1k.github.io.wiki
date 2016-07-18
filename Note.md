@@ -31,3 +31,10 @@ use
 
 ***
  * Best Practice: Always provide a cloneFn (clone attach function) when you call a transclude function since you then get a fresh clone of the original DOM and also have access to the new transclusion scope.
+
+*** 
+```html
+<li ng-hide="day.length > 0">
+    No sessions on this day.
+</li>
+```

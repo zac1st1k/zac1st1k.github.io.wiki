@@ -38,3 +38,7 @@ use
     No sessions on this day.
 </li>
 ```
+
+***
+
+$timeout and $http triggers the digest cycle differently? An ng-click runs $scope.$$phase = $apply during the ng-click method. $http runs $scope.$$phase = $digest during the callback and $timeout actually has $scope.$$phase = null.

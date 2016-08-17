@@ -92,12 +92,19 @@ Object.defineProperty(
                   $scope.myDerivedValue = $scope.myValue * 2;
               },
         configurable: true
-    });
+    }
+);
+
+```
 Now all you need to do is reference accessorWrappedMyValue from ng-model like so:
 
+```html
 <input type="text" ng-model="accessorWrappedMyValue" />
-
 ```
+
+***
 
 add `min-width min-height` for SVG on Safari
-```
+
+***
+

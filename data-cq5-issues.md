@@ -1,1 +1,1 @@
-not compatible with <g-pluralize>
+not compatible with `<g-pluralize>`

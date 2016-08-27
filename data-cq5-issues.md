@@ -1,0 +1,1 @@
+not compatible with <g-pluralize>

@@ -110,3 +110,7 @@ add `min-width min-height` for SVG on Safari
 
 Tool-tip doesn't require clicking to trigger
 radio input navigation is triggered by arrow up and down
+
+***
+
+angular.copy(changes.user.currentValue); break up binding reference

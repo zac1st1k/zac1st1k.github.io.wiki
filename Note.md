@@ -132,3 +132,7 @@ this is equivalent to
 
 callback(i, value)
 except that, within the callback, this is now also set to value.
+
+***
+
+:after cannot be added on input

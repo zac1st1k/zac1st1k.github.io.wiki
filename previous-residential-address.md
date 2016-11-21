@@ -6,3 +6,7 @@
                                 address.locality,
                                 address.state,
                             ].join(', '),
+/* for iPhone 5 */
+.dropdown-menu > li > a {
+  white-space: normal;
+}

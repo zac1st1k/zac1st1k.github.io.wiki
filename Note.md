@@ -1,6 +1,5 @@
  * use git push --force-with-lease 
-```
-
+***
  * do not detect window size with `window.innerWidth/window.innerHeight`
 use 
 ```css
